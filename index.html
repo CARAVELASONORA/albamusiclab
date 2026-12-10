@@ -1,9 +1,43 @@
 <!doctype html>
-<html lang="en" class="h-full">
+<html lang="pt-PT" class="h-full">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Alba Music Lab — Handcrafted Sound in an Automated Age</title>
+    <title>Alba Music Lab — Estúdio de gravação e produção em Marco de Canaveses</title>
+    <meta name="description" content="Estúdio boutique de gravação, produção e composição num antigo lagar de granito em Vila Boa do Bispo, Marco de Canaveses. Música para cinema, TV e palco, produção em estúdio e direção musical ao vivo." />
+    <link rel="canonical" href="https://albamusiclab.com/" />
+    <link rel="alternate" hreflang="pt-PT" href="https://albamusiclab.com/" />
+    <link rel="alternate" hreflang="en" href="https://albamusiclab.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://albamusiclab.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Alba Music Lab" />
+    <meta property="og:title" content="Alba Music Lab — Estúdio de gravação e produção" />
+    <meta property="og:description" content="Estúdio boutique num antigo lagar de granito em Vila Boa do Bispo, Marco de Canaveses." />
+    <meta property="og:url" content="https://albamusiclab.com/" />
+    <meta property="og:image" content="https://albamusiclab.com/images/og.jpg" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#E3D6BA" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Alba Music Lab",
+      "description": "Estúdio boutique de gravação, produção e composição.",
+      "url": "https://albamusiclab.com/",
+      "logo": "https://albamusiclab.com/images/logo-limpo.svg",
+      "image": "https://albamusiclab.com/images/og.jpg",
+      "founder": { "@type": "Person", "name": "Paulo Pires" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Vila Boa do Bispo, Marco de Canaveses",
+        "addressRegion": "Porto",
+        "addressCountry": "PT"
+      },
+      "sameAs": ["https://www.instagram.com/albamusiclab/"]
+    }
+    </script>
     <link rel="icon" type="image/svg+xml" href="images/logo-limpo.svg" />
     <link rel="icon" type="image/png" href="images/favicon.png" />
     <link href="./dist/output.css" rel="stylesheet" />
@@ -39,20 +73,23 @@
             class="hidden md:flex gap-8 text-[0.7rem] font-medium uppercase tracking-widest text-ink-mute"
           >
             <a href="#bio" class="hover-ink transition-colors duration-300"
-              >About</a
+              >Sobre</a
             >
             <a
               href="#services"
               class="hover-ink transition-colors duration-300"
-              >Services</a
+              >Serviços</a
             >
+            <a href="#space" class="hover-ink transition-colors duration-300">Espaço</a>
+            <a href="#listen" class="hover-ink transition-colors duration-300">Ouvir</a>
             <a href="#inquiry" class="hover-ink transition-colors duration-300"
-              >Contact</a
+              >Contacto</a
             >
+            <a href="/en/" lang="en" hreflang="en" class="hover-ink transition-colors duration-300 border-l border-line pl-8" aria-label="View in English">EN</a>
           </div>
 
           <!-- Mobile Menu Button (Right aligned by default in flex) -->
-          <button id="open-menu" class="md:hidden text-ink ml-auto" aria-label="Open menu">
+          <button id="open-menu" class="md:hidden text-ink ml-auto" aria-label="Abrir menu">
             <svg
               width="24"
               height="24"
@@ -74,23 +111,23 @@
             class="flex items-center justify-center gap-3 text-ink-mute text-[0.65rem] md:text-xs font-bold tracking-widest uppercase mb-8 fade-in"
             id="hero-subtitle"
           >
-            <span>Composing</span>
+            <span>Composição</span>
             <span class="signal-dot"></span>
-            <span>Producing</span>
+            <span>Produção</span>
             <span class="signal-dot"></span>
-            <span>Scoring</span>
+            <span>Cinema, TV e palco</span>
           </p>
           <h1
             class="font-display text-6xl md:text-7xl lg:text-8xl font-black tracking-tighter leading-[0.95] mb-12 fade-in-delay-1"
             id="hero-title"
           >
-            Let's craft<br /><span class="font-light tracking-tight">your music</span>
+            Vamos dar forma<br /><span class="font-light tracking-tight">à tua música</span>
           </h1>
           <a
             href="#bio"
             class="btn-primary w-full sm:w-auto inline-flex justify-center items-center gap-3 px-8 py-4 text-[0.7rem] font-bold tracking-widest uppercase rounded-sm fade-in-delay-2"
           >
-            <span>Come in</span>
+            <span>Entra</span>
             <svg
               width="16"
               height="16"
@@ -120,27 +157,27 @@
           <div class="studio-image aspect-[4/5] group hidden md:block">
             <img
               src="images/about.webp"
-              alt="The Person Behind the Music"
+              alt="Paulo Pires a trabalhar na régie do Alba Music Lab"
               class="w-full h-full object-cover tone-filter"
             />
           </div>
           <div>
             <p class="signal-label justify-start mb-6">
-              <span class="signal-dot"></span> About
+              <span class="signal-dot"></span> Sobre
             </p>
             <h2
               class="font-display text-4xl md:text-5xl font-black tracking-tighter mb-8 leading-[1.02]"
               id="bio-title"
             >
-              A Studio Built<br />
-Around the Music
+              Um estúdio construído<br />
+à volta da música
             </h2>
 
             <!-- Mobile Image (visible on mobile only) -->
             <div class="studio-image aspect-[4/5] group md:hidden mb-8">
               <img
                 src="images/about.webp"
-                alt="The Person Behind the Music"
+                alt="Paulo Pires a trabalhar na régie do Alba Music Lab"
                 class="w-full h-full object-cover tone-filter"
               />
             </div>
@@ -149,24 +186,24 @@ Around the Music
               id="bio-text"
             >
               <p>
-                Alba Music Lab isn’t a technical service — it’s a musical conversation. As a boutique studio, every project stays close and personal: composing, producing and shaping sound with the kind of attention that only comes from working with a few artists at a time, not hundreds.
+                O Alba Music Lab é uma conversa musical. Como estúdio boutique, cada projeto é acompanhado de perto: compor, produzir e dar forma ao som com a atenção que só existe quando se trabalha com poucos artistas de cada vez.
 </p>
 <p>
-The studio’s role isn’t just to hit record; it’s to listen to the artist’s vision and help them find their voice, with the craft and consistency to carry it through to a professional result. Founded by composer and producer Paulo Pires, but built around one simple idea: the music always comes first.
+O papel do estúdio vai além de carregar no botão de gravar: é ouvir a visão do artista e ajudá-lo a encontrar a sua voz, com o ofício e a consistência necessários para a levar até um resultado profissional. Fundado pelo compositor e produtor Paulo Pires, assenta numa ideia simples: a música vem sempre primeiro.
               </p>
             </div>
             <div class="mt-12 pt-8 border-t border-line grid grid-cols-3 gap-4 md:gap-12">
               <div>
-                <p class="stat-number font-display text-3xl font-black tracking-tighter text-ink" data-target="75" data-suffix="+">0+</p>
-                <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold mt-2">Works</p>
+                <p class="stat-number font-display text-3xl font-black tracking-tighter text-ink" data-target="75" data-suffix="+">75+</p>
+                <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold mt-2">Obras</p>
               </div>
               <div>
-                <p class="stat-number font-display text-3xl font-black tracking-tighter text-ink" data-target="350" data-suffix="+">0+</p>
-                <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold mt-2">Live Performances</p>
+                <p class="stat-number font-display text-3xl font-black tracking-tighter text-ink" data-target="350" data-suffix="+">350+</p>
+                <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold mt-2">Atuações ao vivo</p>
               </div>
               <div>
-                <p class="stat-number font-display text-3xl font-black tracking-tighter text-ink" data-target="15" data-suffix="+">0+</p>
-                <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold mt-2">Years</p>
+                <p class="stat-number font-display text-3xl font-black tracking-tighter text-ink" data-target="15" data-suffix="+">15+</p>
+                <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold mt-2">Anos</p>
               </div>
             </div>
           </div>
@@ -177,7 +214,7 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
       <div class="signal-bridge fade-in-section" aria-hidden="true">
         <span class="bridge-line bridge-line-top"></span>
         <svg class="w-full max-w-3xl h-10 px-6" viewBox="0 0 400 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-          <path class="signature-divider wave-glow" d="M 0 20 L 110 20 L 118 12 L 127 30 L 136 10 L 145 27 L 152 17 L 160 22 L 200 20 L 240 20 L 249 6 L 258 34 L 267 12 L 276 28 L 283 20 L 400 20" fill="none" stroke="#E52E2E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path class="signature-divider wave-glow" d="M 0 20 L 110 20 L 118 12 L 127 30 L 136 10 L 145 27 L 152 17 L 160 22 L 200 20 L 240 20 L 249 6 L 258 34 L 267 12 L 276 28 L 283 20 L 400 20" fill="none" stroke="#C4442B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
         </svg>
         <span class="bridge-line bridge-line-bottom"></span>
       </div>
@@ -187,10 +224,10 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
         <div class="max-w-7xl mx-auto">
           <div class="text-center mb-10 md:mb-16 fade-in-section">
             <p class="signal-label mb-6">
-              <span class="signal-dot"></span> What we Do <span class="signal-dot"></span>
+              <span class="signal-dot"></span> O que fazemos <span class="signal-dot"></span>
             </p>
             <h2 class="font-display text-4xl md:text-5xl font-black tracking-tighter">
-              Services
+              Serviços
             </h2>
           </div>
           <div class="grid md:grid-cols-2 gap-4">
@@ -202,21 +239,21 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
               <img
                 src="images/scoring.webp"
                 class="absolute inset-0 w-full h-full object-cover opacity-50 tone-filter group-hover:opacity-70"
-                alt="Scoring & Composition"
+                alt="Composição de música para ecrã no estúdio"
               />
               <div class="absolute inset-0 p-8 flex flex-col justify-end z-10">
                 <span
                   class="service-number text-[0.65rem] uppercase tracking-widest font-bold text-signal mb-2"
-                  >01 — Scoring &amp; Composition</span
+                  >01 — Composição para cinema, TV e palco</span
                 >
                 <h3
                   class="font-display text-2xl md:text-2xl font-bold tracking-tight text-white"
                   id="service-1-title"
                 >
-                  Musical Storytelling
+                  Narrativa musical
                 </h3>
                 <p class="service-description text-white/70 text-xs mt-1 max-w-xs">
-                  Music serves the narrative. Working closely with directors and creators, the studio finds the specific musical pulse each scene needs — composing themes that speak where words fail.
+                  A música ao serviço da história. Em diálogo próximo com realizadores e criadores, o estúdio procura o pulso musical de que cada cena precisa e compõe temas que dizem o que as palavras não alcançam.
                 </p>
               </div>
             </div>
@@ -229,23 +266,22 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
               <img
                 src="images/studio.webp"
                 class="absolute inset-0 w-full h-full object-cover opacity-50 tone-filter group-hover:opacity-70"
-                alt="Studio Production"
+                alt="Sessão de produção no Alba Music Lab"
               />
               <div class="absolute inset-0 p-8 flex flex-col justify-end z-10">
                 <span
                   class="service-number text-[0.65rem] uppercase tracking-widest font-bold text-signal mb-2"
-                  >02 — Production &amp; Identity</span
+                  >02 — Produção e identidade</span
                 >
                 <h3
                   class="font-display text-2xl md:text-2xl font-bold tracking-tight text-white"
                   id="service-2-title"
                 >
-                  Studio Production
+                  Produção em estúdio
                 </h3>
                 <p class="service-description text-white/70 text-xs mt-1 max-w-xs">
-                  This is a collaboration. We sit down, we deconstruct your ideas, and we
-                  find the musical identity that fits you. It’s about creating a safe space
-                  to experiment with arrangements until the music feels right.
+                  Um trabalho a dois. Sentamo-nos, desmontamos as tuas ideias e encontramos a identidade musical
+                  que te serve: um espaço seguro para experimentar arranjos até a música soar certa.
                 </p>
               </div>
             </div>
@@ -258,21 +294,21 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
               <img
                 src="images/live.webp"
                 class="absolute inset-0 w-full h-full object-cover opacity-50 tone-filter group-hover:opacity-70"
-                alt="Live Direction"
+                alt="Concerto com direção musical do Alba Music Lab"
               />
               <div class="absolute inset-0 p-8 flex flex-col justify-end z-10">
                 <span
                   class="service-number text-[0.65rem] uppercase tracking-widest font-bold text-signal mb-2"
-                  >03 — Live Direction</span
+                  >03 — Direção musical ao vivo</span
                 >
                 <h3
                   class="font-display text-2xl md:text-2xl font-bold tracking-tight text-white"
                   id="service-3-title"
                 >
-                  From Studio to Stage
+                  Do estúdio para o palco
                 </h3>
                 <p class="service-description text-white/70 text-xs mt-1 max-w-xs">
-                  Taking music to a live audience requires a different mindset. The studio helps translate arrangements into a live musical experience, so every artist feels secure and powerful the moment they step on stage.
+                  Levar a música ao público pede outra cabeça. O estúdio ajuda a traduzir os arranjos para uma experiência ao vivo, para que cada artista se sinta seguro e forte no momento em que sobe ao palco.
                 </p>
               </div>
             </div>
@@ -285,23 +321,22 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
               <img
                 src="images/learn.webp"
                 class="absolute inset-0 w-full h-full object-cover opacity-50 tone-filter group-hover:opacity-70"
-                alt="The Learn"
+                alt="Aula e sessão de mentoria"
               />
               <div class="absolute inset-0 p-8 flex flex-col justify-end z-10">
                 <span
                   class="service-number text-[0.65rem] uppercase tracking-widest font-bold text-signal mb-2"
-                  >04 — The Learn</span
+                  >04 — Formação</span
                 >
                 <h3
                   class="font-display text-2xl md:text-2xl font-bold tracking-tight text-white"
                   id="service-4-title"
                 >
-                  Sharing the Craft
+                  Partilhar o ofício
                 </h3>
                 <p class="service-description text-white/70 text-xs mt-1 max-w-xs">
-                  No secrets, no gatekeeping. A space for us to sit down—online or in
-                  person—and discuss artistry, composition, and the reality of a career
-                  in music. Mentorship based on real-world experience.
+                  Sem segredos. Um espaço para conversarmos, online ou presencialmente, sobre o percurso artístico,
+                  a composição e a realidade de uma carreira na música. Mentoria assente em experiência real.
                 </p>
               </div>
             </div>
@@ -310,11 +345,145 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
         </div>
       </section>
 
-      <!-- Signal bridge: Services → Contact -->
+      <!-- Signal bridge: Services → Space -->
       <div class="signal-bridge fade-in-section" aria-hidden="true">
         <span class="bridge-line bridge-line-top"></span>
         <svg class="w-full max-w-3xl h-10 px-6" viewBox="0 0 400 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-          <path class="signature-divider wave-glow" d="M 0 20 L 110 20 L 118 12 L 127 30 L 136 10 L 145 27 L 152 17 L 160 22 L 200 20 L 240 20 L 249 6 L 258 34 L 267 12 L 276 28 L 283 20 L 400 20" fill="none" stroke="#E52E2E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path class="signature-divider wave-glow" d="M 0 20 L 110 20 L 118 12 L 127 30 L 136 10 L 145 27 L 152 17 L 160 22 L 200 20 L 240 20 L 249 6 L 258 34 L 267 12 L 276 28 L 283 20 L 400 20" fill="none" stroke="#C4442B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="bridge-line bridge-line-bottom"></span>
+      </div>
+
+      <!-- Space Section -->
+      <section id="space" class="px-6 md:px-12 lg:px-24 py-16 md:py-24 fade-in-section relative z-10">
+        <div class="max-w-7xl mx-auto">
+          <div class="grid md:grid-cols-2 gap-12 lg:gap-24 items-start">
+            <div>
+              <p class="signal-label justify-start mb-6">
+                <span class="signal-dot"></span> O Espaço
+              </p>
+              <h2 class="font-display text-4xl md:text-5xl font-black tracking-tighter mb-8 leading-[1.02]">
+                Um antigo lagar<br />em Vila Boa do Bispo
+              </h2>
+              <div class="space-y-6 text-ink-mute leading-relaxed text-sm md:text-base">
+                <p>O Alba Music Lab ocupa um antigo lagar em Vila Boa do Bispo, Marco de Canaveses. A régie fica na sala de pedra: paredes de granito, teto de madeira escura e um tratamento acústico pensado para uma escuta honesta.</p>
+                <p>Ao lado, a Sala da Lareira é a sala de captação: cerca de 50&nbsp;m², com lareira e janelas para as laranjeiras. Uma sala viva, que se reorganiza para cada sessão, de um trio de câmara a uma banda completa.</p>
+              </div>
+              <dl class="mt-12 pt-8 border-t border-line grid grid-cols-2 gap-6">
+                <div>
+                  <dt class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold">Régie</dt>
+                  <dd class="font-display text-lg font-bold tracking-tight text-ink mt-1">Sala de pedra</dd>
+                </div>
+                <div>
+                  <dt class="text-ink-mute text-[0.65rem] uppercase tracking-widest font-bold">Sala de captação</dt>
+                  <dd class="font-display text-lg font-bold tracking-tight text-ink mt-1">Sala da Lareira · ~50&nbsp;m²</dd>
+                </div>
+              </dl>
+            </div>
+            <!-- PHOTOS: replace each placeholder with <img src="images/espaco-*.webp" alt="..." class="w-full h-full object-cover tone-filter" /> -->
+            <div class="grid grid-cols-2 gap-4">
+              <div class="studio-image aspect-[4/5] col-span-2 md:col-span-1 border border-dashed border-ink-mute/40 flex items-center justify-center text-center text-ink-mute text-[0.65rem] uppercase tracking-widest p-6">[Foto · parede de granito]</div>
+              <div class="studio-image aspect-[4/5] hidden md:flex border border-dashed border-ink-mute/40 flex items-center justify-center text-center text-ink-mute text-[0.65rem] uppercase tracking-widest p-6">[Foto · régie]</div>
+              <div class="studio-image aspect-[16/9] col-span-2 border border-dashed border-ink-mute/40 flex items-center justify-center text-center text-ink-mute text-[0.65rem] uppercase tracking-widest p-6">[Foto · Sala da Lareira]</div>
+            </div>
+          </div>
+
+          <!-- Gear -->
+          <div id="gear" class="mt-16 md:mt-24 pt-12 border-t border-line">
+            <p class="signal-label justify-start mb-8">
+              <span class="signal-dot"></span> Equipamento
+            </p>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
+              <div>
+                <h3 class="text-ink text-[0.65rem] uppercase tracking-widest font-bold mb-3">Monitorização</h3>
+                <ul class="space-y-1 text-ink-mute">
+                  <li>Focal Shape Twin</li>
+                  <li>Yamaha HS5</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="text-ink text-[0.65rem] uppercase tracking-widest font-bold mb-3">Interfaces e pré-amplificação</h3>
+                <ul class="space-y-1 text-ink-mute">
+                  <li>Universal Audio Apollo 8</li>
+                  <li>Focusrite Scarlett 18i20</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="text-ink text-[0.65rem] uppercase tracking-widest font-bold mb-3">Microfones</h3>
+                <ul class="space-y-1 text-ink-mute">
+                  <li>Universal Audio Sphere DLX</li>
+                  <li>Neumann KMS 105</li>
+                  <li>Rode NT5 (par)</li>
+                  <li>Shure SM57 ×2, Beta 58A, Beta 52A</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="text-ink text-[0.65rem] uppercase tracking-widest font-bold mb-3">Software</h3>
+                <ul class="space-y-1 text-ink-mute">
+                  <li>Logic Pro</li>
+                  <li>Native Instruments Kontakt 8</li>
+                  <li>Spectrasonics Trilian</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signal bridge: Space → Listen -->
+      <div class="signal-bridge fade-in-section" aria-hidden="true">
+        <span class="bridge-line bridge-line-top"></span>
+        <svg class="w-full max-w-3xl h-10 px-6" viewBox="0 0 400 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="signature-divider wave-glow" d="M 0 20 L 110 20 L 118 12 L 127 30 L 136 10 L 145 27 L 152 17 L 160 22 L 200 20 L 240 20 L 249 6 L 258 34 L 267 12 L 276 28 L 283 20 L 400 20" fill="none" stroke="#C4442B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span class="bridge-line bridge-line-bottom"></span>
+      </div>
+
+      <!-- Listen Section -->
+      <section id="listen" class="px-6 md:px-12 lg:px-24 py-16 md:py-24 fade-in-section relative z-10">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-10 md:mb-16">
+            <p class="signal-label mb-6">
+              <span class="signal-dot"></span> Ouvir <span class="signal-dot"></span>
+            </p>
+            <h2 class="font-display text-4xl md:text-5xl font-black tracking-tighter">Feito no Alba</h2>
+          </div>
+          <!-- PLAYERS: replace each placeholder with
+               <iframe src="https://open.spotify.com/embed/track/SPOTIFY_ID" width="100%" height="152" frameborder="0" loading="lazy" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="..."></iframe> -->
+          <div class="grid md:grid-cols-3 gap-6">
+            <article class="glass-panel rounded-xl p-6 flex flex-col gap-4">
+              <div>
+                <p class="text-signal text-[0.65rem] uppercase tracking-widest font-bold">Produção · Mistura · Masterização</p>
+                <h3 class="font-display text-xl font-bold tracking-tight mt-1">Mr. Devil</h3>
+                <p class="text-ink-mute text-sm">Jéssica Andrade</p>
+              </div>
+              <div class="h-[152px] rounded-xl border border-dashed border-ink-mute/40 flex items-center justify-center text-center text-ink-mute text-[0.65rem] uppercase tracking-widest p-6">[Leitor Spotify]</div>
+            </article>
+            <article class="glass-panel rounded-xl p-6 flex flex-col gap-4">
+              <div>
+                <p class="text-signal text-[0.65rem] uppercase tracking-widest font-bold">Gravado na Sala da Lareira</p>
+                <h3 class="font-display text-xl font-bold tracking-tight mt-1">EnCanto</h3>
+                <p class="text-ink-mute text-sm">Marina Pacheco, Ana Aroso, Isabel Anjo</p>
+              </div>
+              <div class="h-[152px] rounded-xl border border-dashed border-ink-mute/40 flex items-center justify-center text-center text-ink-mute text-[0.65rem] uppercase tracking-widest p-6">[Leitor · após lançamento]</div>
+            </article>
+            <article class="glass-panel rounded-xl p-6 flex flex-col gap-4">
+              <div>
+                <p class="text-signal text-[0.65rem] uppercase tracking-widest font-bold">Banda sonora original</p>
+                <h3 class="font-display text-xl font-bold tracking-tight mt-1">Máximo Risco</h3>
+                <p class="text-ink-mute text-sm">LightBox · SIC</p>
+              </div>
+              <div class="h-[152px] rounded-xl border border-dashed border-ink-mute/40 flex items-center justify-center text-center text-ink-mute text-[0.65rem] uppercase tracking-widest p-6">[Excerto · após autorização]</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signal bridge: Listen → Contact -->
+      <div class="signal-bridge fade-in-section" aria-hidden="true">
+        <span class="bridge-line bridge-line-top"></span>
+        <svg class="w-full max-w-3xl h-10 px-6" viewBox="0 0 400 40" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+          <path class="signature-divider wave-glow" d="M 0 20 L 110 20 L 118 12 L 127 30 L 136 10 L 145 27 L 152 17 L 160 22 L 200 20 L 240 20 L 249 6 L 258 34 L 267 12 L 276 28 L 283 20 L 400 20" fill="none" stroke="#C4442B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"></path>
         </svg>
         <span class="bridge-line bridge-line-bottom"></span>
       </div>
@@ -324,33 +493,33 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
         <div class="max-w-3xl mx-auto glass-panel rounded-xl p-6 md:p-12">
           <div class="text-center mb-12">
              <p class="signal-label mb-6">
-               <span class="signal-dot"></span> Let’s make some music <span class="signal-dot"></span>
+               <span class="signal-dot"></span> Vamos fazer música <span class="signal-dot"></span>
              </p>
-             <h2 class="font-display text-3xl md:text-4xl font-bold tracking-tight leading-snug">Every project starts with a conversation. Let's see if we are a good fit for each other.</h2>
+             <h2 class="font-display text-3xl md:text-4xl font-bold tracking-tight leading-snug">Cada projeto começa com uma conversa. Vamos ver se fazemos sentido juntos.</h2>
           </div>
 
           <form class="space-y-8" id="contact-form" action="https://formspree.io/f/xdavdqld" method="POST" novalidate>
             <div class="grid md:grid-cols-2 gap-8">
               <div class="space-y-2">
-                <label for="name" class="text-[0.65rem] font-bold text-ink tracking-widest uppercase">Name</label>
-                <input type="text" id="name" name="name" required autocomplete="name" class="input-minimal w-full p-4 text-sm font-medium placeholder:text-ink-mute" placeholder="Your Name">
+                <label for="name" class="text-[0.65rem] font-bold text-ink tracking-widest uppercase">Nome</label>
+                <input type="text" id="name" name="name" required autocomplete="name" class="input-minimal w-full p-4 text-sm font-medium placeholder:text-ink-mute" placeholder="O teu nome">
               </div>
               <div class="space-y-2">
                 <label for="email" class="text-[0.65rem] font-bold text-ink tracking-widest uppercase">Email</label>
-                <input type="email" id="email" name="email" required autocomplete="email" class="input-minimal w-full p-4 text-sm font-medium placeholder:text-ink-mute" placeholder="your@email.com">
+                <input type="email" id="email" name="email" required autocomplete="email" class="input-minimal w-full p-4 text-sm font-medium placeholder:text-ink-mute" placeholder="o.teu@email.com">
               </div>
             </div>
             <div class="space-y-2">
-              <label for="message" class="text-[0.65rem] font-bold text-ink tracking-widest uppercase">Message</label>
-              <textarea id="message" name="message" required rows="4" class="input-minimal w-full p-4 text-sm font-medium resize-none placeholder:text-ink-mute" placeholder="Tell us about your project..."></textarea>
+              <label for="message" class="text-[0.65rem] font-bold text-ink tracking-widest uppercase">Mensagem</label>
+              <textarea id="message" name="message" required rows="4" class="input-minimal w-full p-4 text-sm font-medium resize-none placeholder:text-ink-mute" placeholder="Fala-nos do teu projeto..."></textarea>
             </div>
             <!-- Honeypot anti-spam: hidden from humans, bots fill it and get rejected -->
             <input type="text" name="_gotcha" id="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" style="display:none !important">
             <!-- Sets the email subject in Formspree -->
-            <input type="hidden" name="_subject" value="New inquiry from Alba Music Lab website">
+            <input type="hidden" name="_subject" value="Novo contacto pelo site do Alba Music Lab">
             <div class="text-center pt-4">
               <button type="submit" class="btn-primary w-full md:w-auto inline-flex justify-center items-center gap-3 px-10 py-4 text-[0.7rem] font-bold tracking-widest uppercase rounded-sm group">
-                <span>Send Message</span>
+                <span>Enviar mensagem</span>
                 <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" class="group-hover:translate-x-1 transition-transform">
                   <path d="M2 8h12M9 3l5 5-5 5" />
                 </svg>
@@ -360,13 +529,24 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
               </button>
             </div>
           </form>
+          <div class="mt-12 pt-8 border-t border-line flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+              <p class="text-ink text-[0.65rem] uppercase tracking-widest font-bold">Vila Boa do Bispo · Marco de Canaveses</p>
+              <p class="text-ink-mute text-xs mt-1">Visitas ao estúdio por marcação.</p>
+            </div>
+            <!-- WHATSAPP: replace WHATSAPP_NUMBER with the number in international format, digits only (e.g. 3519XXXXXXXX) -->
+            <a href="https://wa.me/WHATSAPP_NUMBER" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-6 py-3 text-[0.7rem] font-bold tracking-widest uppercase rounded-sm border border-ink text-ink hover:bg-ink hover:text-paper transition-colors">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.4A8.4 8.4 0 1 1 21 11.5z"></path></svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
           <!-- Success Message -->
           <div id="form-success" class="mt-6 hidden p-4 bg-emerald-50 text-emerald-700 text-xs text-center border border-emerald-100 rounded-sm">
-            Thank you! Your message has been sent, we'll get back to you soon.
+            Obrigado! A tua mensagem foi enviada. Respondemos em breve.
           </div>
           <!-- Error Message -->
           <div id="form-error" class="mt-6 hidden p-4 bg-red-50 text-signal text-xs text-center border border-red-100 rounded-sm">
-            Something went wrong while sending your message. Please try again.
+            Ocorreu um erro ao enviar a mensagem. Tenta novamente.
           </div>
           <script>
             document.addEventListener('DOMContentLoaded', () => {
@@ -416,7 +596,7 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
                 const loader = button.querySelector('.btn-loader');
                 const originalContent = label.textContent;
 
-                label.textContent = 'Sending';
+                label.textContent = 'A enviar';
                 loader.classList.remove('hidden');
                 button.disabled = true;
                 formError.classList.add('hidden');
@@ -443,7 +623,7 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
                   const result = await response.json();
 
                   if (response.ok) {
-                    label.textContent = 'Message Sent';
+                    label.textContent = 'Mensagem enviada';
                     loader.classList.add('hidden');
                     form.reset();
                     formSuccess.classList.remove('hidden');
@@ -477,9 +657,11 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
            <p class="text-ink-mute text-[0.65rem] uppercase tracking-widest">©2026 <span class="font-bold text-ink">Alba Music Lab</span></p>
          </aside>
          <nav class="flex gap-6 text-ink-mute text-[0.7rem] font-medium uppercase tracking-widest">
-           <a class="hover-ink transition-colors" href="#bio">About</a>
-           <a class="hover-ink transition-colors" href="#services">Services</a>
-           <a class="hover-ink transition-colors" href="#inquiry">Contact</a>
+           <a class="hover-ink transition-colors" href="#bio">Sobre</a>
+           <a class="hover-ink transition-colors" href="#services">Serviços</a>
+           <a class="hover-ink transition-colors" href="#space">Espaço</a>
+           <a class="hover-ink transition-colors" href="#listen">Ouvir</a>
+           <a class="hover-ink transition-colors" href="#inquiry">Contacto</a>
          </nav>
          <div class="flex h-5 gap-4 items-center mt-2">
            <a href="https://www.instagram.com/albamusiclab/" target="_blank" rel="noopener noreferrer" class="text-ink-mute hover-ink transition-colors" aria-label="Instagram">
@@ -492,11 +674,14 @@ The studio’s role isn’t just to hit record; it’s to listen to the artist�
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="fixed inset-0 z-40 bg-white/95 backdrop-blur-xl transform translate-x-full transition-transform duration-500 ease-in-out flex items-center justify-center md:hidden">
       <div class="flex flex-col gap-8 text-center">
-        <a href="#bio" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">About</a>
-        <a href="#services" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Services</a>
-        <a href="#inquiry" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Contact</a>
+        <a href="#bio" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Sobre</a>
+        <a href="#services" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Serviços</a>
+        <a href="#space" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Espaço</a>
+        <a href="#listen" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Ouvir</a>
+        <a href="#inquiry" class="mobile-link text-2xl font-display font-black tracking-tighter text-ink hover:text-signal transition-colors duration-300">Contacto</a>
+        <a href="/en/" lang="en" hreflang="en" class="mobile-link text-sm font-bold tracking-widest uppercase text-ink-mute hover:text-signal transition-colors duration-300">English</a>
       </div>
-      <button id="close-menu" class="absolute top-6 right-6 text-ink-mute hover-ink" aria-label="Close menu">
+      <button id="close-menu" class="absolute top-6 right-6 text-ink-mute hover-ink" aria-label="Fechar menu">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
           <path d="M18 6L6 18M6 6l12 12" />
         </svg>

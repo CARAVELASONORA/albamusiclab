@@ -4,13 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>404 - Page Not Found | Alba Music Lab</title>
-    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="icon" type="image/svg+xml" href="images/logo-limpo.svg" />
     <link rel="icon" type="image/png" href="images/favicon.png" />
     <link href="./dist/output.css" rel="stylesheet" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;700;900&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Outfit:wght@200;300;400;500;700;900&amp;display=swap"
       rel="stylesheet"
     />
   </head>
@@ -19,15 +19,24 @@
     <main class="grid min-h-full place-items-center px-6 py-24 sm:py-32 lg:px-8 relative z-10">
       <div class="text-center flex flex-col items-center">
         <div class="logo-container fade-in mb-10">
-          <svg class="w-32 h-32 md:w-40 md:h-40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Alba acoustic signature">
-            <defs>
-              <mask id="void-cut-404">
-                <rect width="100" height="100" fill="white"></rect>
-                <rect x="0" y="55" width="100" height="16" fill="black"></rect>
-              </mask>
-            </defs>
-            <path d="M50 10 L15 85 H32 L50 45 L68 85 H85 L50 10Z" fill="#050505" mask="url(#void-cut-404)"></path>
-            <path class="draw-wave wave-glow" d="M 26.5 64 L 28.5 64 L 31 59 L 34 68 L 37 60 L 40 66 L 42 63 L 45 64 L 51 64 L 54 56 L 57 71 L 60 59 L 63 67 L 65 64 L 73.5 64" fill="none" stroke="#E52E2E" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <svg class="w-32 h-32 md:w-40 md:h-40" viewBox="12 7 76 81" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alba Music Lab">
+            <defs><mask id="e404-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="white"/><rect x="0" y="55" width="100" height="16" fill="black"/><path d="M 36 32.6 L 64 31.4" stroke="black" stroke-width="1" fill="none"/><path d="M 27 50.6 L 49 49.7" stroke="black" stroke-width="1" fill="none"/><path d="M 51 52.2 L 73 53.1" stroke="black" stroke-width="1" fill="none"/><path d="M 15 78.6 L 38 77.8" stroke="black" stroke-width="1" fill="none"/></mask>
+<filter id="e404-stone" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.35" numOctaves="2" seed="3" result="warp"/>
+<feDisplacementMap in="SourceGraphic" in2="warp" scale="1.3" xChannelSelector="R" yChannelSelector="G" result="rough"/>
+<feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="3" seed="11" result="grain"/>
+<feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -8 0 0 0 3.0" result="lm"/>
+<feFlood flood-color="#7B756D" result="lc"/><feComposite in="lc" in2="lm" operator="in" result="ls"/>
+<feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  8 0 0 0 -5.0" result="dm"/>
+<feFlood flood-color="#121110" result="dc"/><feComposite in="dc" in2="dm" operator="in" result="ds"/>
+<feMerge result="sp"><feMergeNode in="ls"/><feMergeNode in="ds"/></feMerge>
+<feComposite in="sp" in2="rough" operator="atop"/>
+</filter>
+<filter id="e404-hand" x="-10%" y="-20%" width="120%" height="140%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="2" seed="21" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="0.7" xChannelSelector="R" yChannelSelector="G"/>
+</filter></defs>
+            <g filter="url(#e404-stone)"><path d="M50 10 L15 85 H32 L50 45 L68 85 H85 L50 10Z" fill="#2B2926" mask="url(#e404-cut)"/></g><path class="draw-wave wave-glow" d="M 26.5 64 L 28.5 64 L 31 59 L 34 68 L 37 60 L 40 66 L 42 63 L 45 64 L 51 64 L 54 56 L 57 71 L 60 59 L 63 67 L 65 64 L 73.5 64" fill="none" stroke="#C4442B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#e404-hand)"/>
           </svg>
         </div>
         <p class="signal-label mb-4">
